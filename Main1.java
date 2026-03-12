@@ -8,6 +8,8 @@ public class Main1 {
     public static void main(String[] args) {
         JFrame game = new JFrame();
         Model1 model = new Model1();
+        Print print = new Print("Hello");
+        print.print(print);
         Controller1 controller = new Controller1(model);
         game.setTitle("2048");
         game.setDefaultCloseOperation(WindowConstants.EXIT_ON_CLOSE);
@@ -17,5 +19,7 @@ public class Main1 {
         game.add(controller.getView());
         game.setLocationRelativeTo(null);
         game.setVisible(true);
+
+
     }
 }
